@@ -30,10 +30,10 @@ export default function FeaturedSchemes() {
             <h2 className="text-4xl font-headline font-bold text-white mb-4">
               Featured Flagship Schemes
             </h2>
-            <p className="text-primary-container max-w-xl">
-              Direct access to government initiatives designed to provide financial relief and
-              operational excellence for your business.
-            </p>
+            <p className="text-white max-w-xl">
+  Direct access to government initiatives designed to provide financial relief and
+  operational excellence for your business.
+</p>
           </div>
           <button className="hidden md:flex items-center gap-2 text-white font-bold border-b-2 border-secondary pb-1 hover:text-secondary transition-all">
             View All Schemes{' '}
