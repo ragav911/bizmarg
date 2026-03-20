@@ -76,7 +76,7 @@ export default function Services() {
               </div>
               {!s.arrowIcon && <div className="mb-6"></div>}
               <h3 className={s.titleClass}>{s.title}</h3>
-              <p className={`${s.colSpan === 'md:col-span-4' && s.listItems ? 'text-primary-container text-sm leading-relaxed mb-6' : 'text-on-surface-variant mb-6'} ${s.colSpan === 'md:col-span-8' ? '' : 'text-sm'}`}>
+              <p className={`${s.colSpan === 'md:col-span-4' && s.listItems ? 'text-white text-sm leading-relaxed mb-6' : 'text-on-surface-variant mb-6'} ${s.colSpan === 'md:col-span-8' ? '' : 'text-sm'}`}>
                 {s.desc}
               </p>
               {s.tags && (
